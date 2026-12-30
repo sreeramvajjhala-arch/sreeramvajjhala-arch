@@ -6,9 +6,9 @@
   </picture>
 </p>
 
-<h1 align="center">hey, i'm sreeram</h1>
+<h1 align="center">Hey, i'm Sreeram</h1>
 
-<p align="center"><sub>third-year cs · vizag · genai + rag</sub></p>
+<p align="center"><sub>Third-year CS · vizag · genai + rag</sub></p>
 
 <p align="center">a tiny pixel-art desk monkey · six moods · zero guilt</p>
 
