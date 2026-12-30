@@ -11,22 +11,22 @@
 <p align="center"><sub>Third-year CS · vizag · genai + rag</sub></p>
 
 
-### lately
+### Lately
 
 i build stuff with llms, contribute to open source, and read papers i barely understand.
 
-### things i've made
+### Things i've made
 
 - [doomscroll-monkey](https://github.com/sreeramvajjhala-arch/doomscroll-monkey) — pixel-art desktop pet, six moods, pomodoro, zero guilt
 - [icl-vs-rag](https://github.com/sreeramvajjhala-arch/icl-vs-rag-question-generation) — laptop-scale paper replication on SQuAD
 - [cashcast](https://github.com/sreeramvajjhala-arch/cashcast-ai-cashflow-forecasting) — cash-flow forecaster, flags 30-day deficit risk
 - [nudgee-approval-intel](https://github.com/sreeramvajjhala-arch/nudgee-approval-intel) — whatsapp approval extractor, 12/12 evals
 
-### tools i reach for
+### Tools i reach for
 
 <code>python</code> · <code>typescript</code> · <code>next.js</code> · <code>flask</code> · <code>fastapi</code> · <code>supabase</code> · <code>scikit-learn</code>
 
-### elsewhere
+### Elsewhere
 
 [linkedin](https://linkedin.com/in/sreeram-reddy-vajjhala-073084189) · [instagram](https://instagram.com/sreeram._.reddy) · [x](https://x.com/SreeramVaj369) · [reddit](https://reddit.com/user/No_Gap_6845) · [email](mailto:sreeramvajjhala@gmail.com)
 
