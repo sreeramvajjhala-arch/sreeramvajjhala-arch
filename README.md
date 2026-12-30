@@ -10,7 +10,6 @@
 
 <p align="center"><sub>Third-year CS · vizag · genai + rag</sub></p>
 
-<p align="center">a tiny pixel-art desk monkey · six moods · zero guilt</p>
 
 ### lately
 
