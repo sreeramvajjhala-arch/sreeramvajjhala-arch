@@ -1,14 +1,16 @@
-<div align="center">
-  <pre>
-   ▄████▄
-  █ ▄  ▄ █
-  █  ᴥ   █
-  ▀█▄██▄█▀
-  </pre>
-  <samp>tiny desktop monkey · keeping an eye on my doomscrolling</samp>
-  <br><br>
-  <samp>third-year cs · vizag</samp>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/monkey-dusk.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/monkey-moss.png" />
+    <img src="./assets/monkey-moss.png" alt="pixel-art monkey" width="144" />
+  </picture>
+</p>
+
+<h1 align="center">hey, i'm sreeram</h1>
+
+<p align="center"><sub>third-year cs · vizag · genai + rag</sub></p>
+
+<p align="center">a tiny pixel-art desk monkey · six moods · zero guilt</p>
 
 ### lately
 
@@ -23,7 +25,7 @@ into genai and rag. i like reproducing papers before cold-mailing professors, an
 
 ### tools i reach for
 
-<samp>python · typescript · next.js · flask · fastapi · supabase · scikit-learn</samp>
+<code>python</code> · <code>typescript</code> · <code>next.js</code> · <code>flask</code> · <code>fastapi</code> · <code>supabase</code> · <code>scikit-learn</code>
 
 ### elsewhere
 
