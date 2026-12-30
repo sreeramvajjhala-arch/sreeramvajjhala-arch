@@ -14,7 +14,7 @@
 
 ### lately
 
-into genai and rag. i like reproducing papers before cold-mailing professors, and making open-source prs in api dash, agentstruct, and agentwatch.
+i build stuff with llms, contribute to open source, and read papers i barely understand.
 
 ### things i've made
 
