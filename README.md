@@ -8,7 +8,7 @@
 
 <h1 align="center">Hey, I'm Sreeram</h1>
 
-<p align="center"><sub>Third-year CS · vizag · genai + rag</sub></p>
+<p align="center"><sub>Third-year CS · Vizag · Genai + RAG</sub></p>
 
 
 ### Lately
