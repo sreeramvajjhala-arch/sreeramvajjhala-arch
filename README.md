@@ -13,7 +13,7 @@
 
 ### Lately
 
-i build stuff with llms, contribute to open source, and read papers i barely understand.
+i build stuff, contribute to open source, and read papers i barely understand.
 
 ### Things i've made
 
