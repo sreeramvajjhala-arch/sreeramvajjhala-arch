@@ -1,37 +1,28 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/monkey-dusk.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/monkey-moss.png" />
-    <img src="./assets/monkey-moss.png" alt="pixel-art monkey" width="144" />
-  </picture>
-</p>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=sreeramvajjhala-arch"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=sreeramvajjhala-arch&mode=light&theme=neon&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=sreeramvajjhala-arch&mode=dark&theme=neon&v=2026-11-11" width="100%" alt="Sreeram's code pet, standing in for the Doomscroll Monkey" />
+</picture></a>
 
-<h1 align="center">Hey, I'm Sreeram</h1>
-
-<p align="center"><sub>Third-year CS · Vizag · Genai + RAG</sub></p>
-
-
-### Lately
-
-i build stuff, contribute to open source, and read papers i barely understand.
-
-### Things i've made
-
-- [doomscroll-monkey](https://github.com/sreeramvajjhala-arch/doomscroll-monkey) — pixel-art desktop pet, six moods, pomodoro, zero guilt
-- [icl-vs-rag](https://github.com/sreeramvajjhala-arch/icl-vs-rag-question-generation) — laptop-scale paper replication on SQuAD
-- [cashcast](https://github.com/sreeramvajjhala-arch/cashcast-ai-cashflow-forecasting) — cash-flow forecaster, flags 30-day deficit risk
-- [nudgee-approval-intel](https://github.com/sreeramvajjhala-arch/nudgee-approval-intel) — whatsapp approval extractor, 12/12 evals
-
-### Tools i reach for
-
-<code>python</code> · <code>typescript</code> · <code>next.js</code> · <code>flask</code> · <code>fastapi</code> · <code>supabase</code> · <code>scikit-learn</code>
-
-### Elsewhere
-
-[linkedin](https://linkedin.com/in/sreeram-reddy-vajjhala-073084189) · [instagram](https://instagram.com/sreeram._.reddy) · [x](https://x.com/SreeramVaj369) · [reddit](https://reddit.com/user/No_Gap_6845) · [email](mailto:sreeramvajjhala@gmail.com)
+<sub>third-year cs, vizag. i build stuff with llms, contribute to open source, and read papers i barely understand. the pet grows with my real contributions: a 13-week streak fills its meter, a full year makes it glow, two quiet weeks put it to sleep.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sreeramvajjhala-arch/sreeramvajjhala-arch/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sreeramvajjhala-arch/sreeramvajjhala-arch/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/sreeramvajjhala-arch/sreeramvajjhala-arch/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=sreeramvajjhala-arch&mode=light&theme=neon&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=sreeramvajjhala-arch&mode=dark&theme=neon&v=2026-11-11" width="100%" alt="About Sreeram: GenAI and RAG builder, open-source contributor, Python and TypeScript" />
 </picture>
+
+<a href="https://github.com/sreeramvajjhala-arch/doomscroll-monkey"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=sreeramvajjhala-arch&i=0&r=doomscroll-monkey&mode=light&theme=neon&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=sreeramvajjhala-arch&i=0&r=doomscroll-monkey&mode=dark&theme=neon&v=2026-11-11" width="49%" alt="doomscroll-monkey: pixel-art desktop monkey for focus, pomodoro and reflections. no streaks, no guilt, fully local" /></picture></a> <a href="https://github.com/sreeramvajjhala-arch/nudgee-approval-intel"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=sreeramvajjhala-arch&i=1&r=nudgee-approval-intel&mode=light&theme=neon&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=sreeramvajjhala-arch&i=1&r=nudgee-approval-intel&mode=dark&theme=neon&v=2026-11-11" width="49%" alt="nudgee-approval-intel: WhatsApp approval extractor with Zod guardrails, 12/12 evals, 22/22 guardrails" /></picture></a>
+<a href="https://github.com/sreeramvajjhala-arch/cashcast-ai-cashflow-forecasting"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=sreeramvajjhala-arch&i=2&r=cashcast-ai-cashflow-forecasting&mode=light&theme=neon&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=sreeramvajjhala-arch&i=2&r=cashcast-ai-cashflow-forecasting&mode=dark&theme=neon&v=2026-11-11" width="49%" alt="cashcast: personal cash-flow forecasting with Prophet and scikit-learn, recurring bills and deficit alerts" /></picture></a> <a href="https://github.com/sreeramvajjhala-arch/icl-vs-rag"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=sreeramvajjhala-arch&i=3&r=icl-vs-rag&mode=light&theme=neon&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=sreeramvajjhala-arch&i=3&r=icl-vs-rag&mode=dark&theme=neon&v=2026-11-11" width="49%" alt="icl-vs-rag: replicated an IIT Kharagpur question-generation paper, ICL beat RAG on ROUGE-L" /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=sreeramvajjhala-arch&mode=light&theme=neon&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=sreeramvajjhala-arch&mode=dark&theme=neon&v=2026-11-11" width="100%" alt="Languages: Python, TypeScript, JavaScript, HTML, CSS" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=sreeramvajjhala-arch&mode=light&theme=neon&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=sreeramvajjhala-arch&mode=dark&theme=neon&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+[LinkedIn](https://www.linkedin.com/in/sreeram-reddy-vajjhala-073084189) · [Instagram](https://www.instagram.com/sreeram._.reddy) · [X](https://x.com/SreeramVaj369) · [GitHub](https://github.com/sreeramvajjhala-arch)
+
+<sub>code pet, fed by real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=footer&utm_content=sreeramvajjhala-arch">GitSkins</a></sub>
