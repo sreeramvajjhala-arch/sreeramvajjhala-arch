@@ -3,7 +3,7 @@
   <img src="https://www.gitskins.com/api/section/pet-device?username=sreeramvajjhala-arch&mode=dark&theme=neon&v=2026-11-11" width="100%" alt="Sreeram's code pet, standing in for the Doomscroll Monkey" />
 </picture></a>
 
-<sub>third-year cs, vizag. i build stuff with llms, contribute to open source, and read papers i barely understand. the pet grows with my real contributions: a 13-week streak fills its meter, a full year makes it glow, two quiet weeks put it to sleep.</sub>
+<sub>I’m a third-year CS student in Vizag who tinkers with LLMs, contributes to open source, and optimistically reads research papers I barely understand. My little pet here runs entirely on real contributions: a 13-week streak fills its meter, a full year makes it glow, and two quiet weeks send it straight into hibernation.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=sreeramvajjhala-arch&mode=light&theme=neon&v=2026-11-11" />
